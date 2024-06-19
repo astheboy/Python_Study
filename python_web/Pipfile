@@ -4,11 +4,16 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-openai = "*"
+openai = "==0.28"
 django = "*"
 python-dotenv = "*"
 gunicorn = "*"
 beautifulsoup4 = "*"
+notion-client = "*"
+requests = "*"
+selenium = "*"
+webdriver-manager = "*"
+google-api-python-client = "*"
 
 [dev-packages]
 

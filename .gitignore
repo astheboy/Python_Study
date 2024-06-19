@@ -8,3 +8,16 @@ python_web/textquiz/.env
 .DS_Store
 .DS_Store
 ChatGPT_project/.env
+python_web/python_web/.env
+python_web/Pipfile.lock
+python_web/Pipfile
+python_web/bing_search_result.html
+python_web/google_search_result.html
+python_data/Pipfile
+python_web/Pipfile
+python_web/Pipfile.lock
+python_data/Pipfile.lock
+python_data/Pipfile
+python_data/Pipfile.lock
+python_web/Pipfile
+python_web/Pipfile.lock
