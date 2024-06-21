@@ -14,6 +14,17 @@ requests = "*"
 selenium = "*"
 webdriver-manager = "*"
 google-api-python-client = "*"
+isodate = "*"
+google-auth = "*"
+google-auth-oauthlib = "*"
+google-auth-httplib2 = "*"
+transformers = "*"
+torch = "*"
+apscheduler = "*"
+flask = "*"
+matplotlib = "*"
+pandas = "*"
+scikit-learn = "*"
 
 [dev-packages]
 
