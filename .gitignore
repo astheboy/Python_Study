@@ -21,3 +21,4 @@ python_data/Pipfile
 python_data/Pipfile.lock
 python_web/Pipfile
 python_web/Pipfile.lock
+streamlit-TPACK/

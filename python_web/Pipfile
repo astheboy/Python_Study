@@ -22,9 +22,6 @@ transformers = "*"
 torch = "*"
 apscheduler = "*"
 flask = "*"
-matplotlib = "*"
-pandas = "*"
-scikit-learn = "*"
 
 [dev-packages]
 
